@@ -1,0 +1,2 @@
+sistema,opera,ruolo,pagine,cer,wer,cer_ic_basso,cer_ic_alto,corrette,corrette_modificate,sovra_correzione,fuori_dizionario,fuori_dizionario_modificate,modernizzazione,errate,modificate,giuste,precision_corr,recall_corr,f1_corr,precision_ril,recall_ril,f1_ril
+diz,foscolo1802,training,105,0.0471,0.2181,0.0443,0.05,44868,2055,0.0458,4151,2055,0.4951,4136,3973,1106,0.2784,0.2674,0.2728,0.4828,0.4637,0.4731

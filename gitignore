@@ -1,0 +1,30 @@
+# Cache Python e ambienti virtuali
+__pycache__/
+*.pyc
+.venv/
+venv/
+*venv*/
+
+# Dati generati dagli script
+out/
+out_cv/
+out_perm/
+out_*/
+risorse_cv/
+dizionario/
+ocr/
+gold/
+img/
+log/
+
+# Sorgenti e scansioni (non pubblicabili)
+sorgenti/
+tessdata/
+*.djvu
+*.png
+*.tif
+*.wiki
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+sistema,opera,ruolo,pagine,cer,wer,cer_ic_basso,cer_ic_alto,corrette,corrette_modificate,sovra_correzione,fuori_dizionario,fuori_dizionario_modificate,modernizzazione,errate,modificate,giuste,precision_corr,recall_corr,f1_corr,precision_ril,recall_ril,f1_ril
+corr,beccaria1764,training,124,0.0361,0.187,0.0342,0.038,25405,23,0.0009,1345,1,0.0007,3272,935,879,0.9401,0.2686,0.4179,0.9754,0.2787,0.4336

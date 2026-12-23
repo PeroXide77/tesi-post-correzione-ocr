@@ -1,0 +1,2 @@
+sistema,opera,ruolo,pagine,cer,wer,cer_ic_basso,cer_ic_alto,corrette,corrette_modificate,sovra_correzione,fuori_dizionario,fuori_dizionario_modificate,modernizzazione,errate,modificate,giuste,precision_corr,recall_corr,f1_corr,precision_ril,recall_ril,f1_ril
+corr,mazzini1860,training,144,0.0577,0.2814,0.0523,0.0635,31527,31,0.001,2554,0,0.0,3475,809,712,0.8801,0.2049,0.3324,0.9617,0.2239,0.3632

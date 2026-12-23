@@ -1,0 +1,5 @@
+# Librerie Python importate dal progetto (verificate nel codice in src/)
+# La versione di wordfreq è quella usata nella tesi.
+rapidfuzz
+requests
+wordfreq==3.1.1

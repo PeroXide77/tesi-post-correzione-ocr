@@ -1,0 +1,2 @@
+sistema,opera,ruolo,pagine,cer,wer,cer_ic_basso,cer_ic_alto,corrette,corrette_modificate,sovra_correzione,fuori_dizionario,fuori_dizionario_modificate,modernizzazione,errate,modificate,giuste,precision_corr,recall_corr,f1_corr,precision_ril,recall_ril,f1_ril
+diz,bruno1585,dev,76,0.0702,0.2924,0.0668,0.0738,16978,1084,0.0638,1871,1084,0.5794,3743,3145,1137,0.3615,0.3038,0.3301,0.6553,0.5506,0.5984

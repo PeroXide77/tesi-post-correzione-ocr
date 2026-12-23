@@ -1,0 +1,3 @@
+sistema,opera,ruolo,pagine,cer,wer,cer_ic_basso,cer_ic_alto,corrette,corrette_modificate,sovra_correzione,fuori_dizionario,fuori_dizionario_modificate,modernizzazione,errate,modificate,giuste,precision_corr,recall_corr,f1_corr,precision_ril,recall_ril,f1_ril
+corr,bettoni1808,test,100,0.045,0.2561,0.0422,0.048,13810,39,0.0028,1358,7,0.0052,1516,581,501,0.8623,0.3305,0.4778,0.9329,0.3575,0.5169
+corr,redi1668,test,192,0.0891,0.4566,0.0829,0.0969,33006,88,0.0027,3968,11,0.0028,4577,475,209,0.44,0.0457,0.0827,0.8147,0.0846,0.1532

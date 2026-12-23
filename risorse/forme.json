@@ -1,0 +1,802 @@
+{
+ "nen": {
+  "n": 7,
+  "errori": 7,
+  "gold": "non"
+ },
+ "ui": {
+  "n": 6,
+  "errori": 6,
+  "gold": "di"
+ },
+ "sìeno": {
+  "n": 12,
+  "errori": 12,
+  "gold": "sieno"
+ },
+ "nomini": {
+  "n": 6,
+  "errori": 6,
+  "gold": "uomini"
+ },
+ "sì": {
+  "n": 684,
+  "errori": 593,
+  "gold": "si"
+ },
+ "ques": {
+  "n": 7,
+  "errori": 7,
+  "gold": "questi"
+ },
+ "queslo": {
+  "n": 8,
+  "errori": 8,
+  "gold": "questo"
+ },
+ "sé": {
+  "n": 63,
+  "errori": 63,
+  "gold": "se"
+ },
+ "în": {
+  "n": 20,
+  "errori": 20,
+  "gold": "in"
+ },
+ "quesla": {
+  "n": 7,
+  "errori": 7,
+  "gold": "questa"
+ },
+ "classì": {
+  "n": 26,
+  "errori": 26,
+  "gold": "classi"
+ },
+ "quesle": {
+  "n": 6,
+  "errori": 6,
+  "gold": "queste"
+ },
+ "esìge": {
+  "n": 6,
+  "errori": 6,
+  "gold": "esige"
+ },
+ "principi": {
+  "n": 15,
+  "errori": 8,
+  "gold": "principii"
+ },
+ "quesli": {
+  "n": 5,
+  "errori": 5,
+  "gold": "questi"
+ },
+ "îl’": {
+  "n": 13,
+  "errori": 13,
+  "gold": "l"
+ },
+ "sìmili": {
+  "n": 5,
+  "errori": 5,
+  "gold": "simili"
+ },
+ "essì": {
+  "n": 58,
+  "errori": 58,
+  "gold": "essi"
+ },
+ "impressìoni": {
+  "n": 8,
+  "errori": 8,
+  "gold": "impressioni"
+ },
+ "det": {
+  "n": 5,
+  "errori": 5,
+  "gold": "dei"
+ },
+ "c": {
+  "n": 38,
+  "errori": 37,
+  "gold": "e"
+ },
+ "necessìtà": {
+  "n": 25,
+  "errori": 25,
+  "gold": "necessità"
+ },
+ "im": {
+  "n": 15,
+  "errori": 14,
+  "gold": "in"
+ },
+ "uomim": {
+  "n": 9,
+  "errori": 9,
+  "gold": "uomini"
+ },
+ "quesù": {
+  "n": 7,
+  "errori": 7,
+  "gold": "questi"
+ },
+ "quasì": {
+  "n": 81,
+  "errori": 81,
+  "gold": "quasi"
+ },
+ "il’": {
+  "n": 13,
+  "errori": 8,
+  "gold": "l"
+ },
+ "passì": {
+  "n": 7,
+  "errori": 7,
+  "gold": "passi"
+ },
+ "interessì": {
+  "n": 22,
+  "errori": 22,
+  "gold": "interessi"
+ },
+ "ja": {
+  "n": 25,
+  "errori": 24,
+  "gold": "la"
+ },
+ "hbertà": {
+  "n": 5,
+  "errori": 5,
+  "gold": "libertà"
+ },
+ "p’": {
+  "n": 27,
+  "errori": 27,
+  "gold": "l"
+ },
+ "n": {
+  "n": 6,
+  "errori": 5,
+  "gold": "in"
+ },
+ "siìcurezza": {
+  "n": 7,
+  "errori": 7,
+  "gold": "sicurezza"
+ },
+ "m": {
+  "n": 31,
+  "errori": 27,
+  "gold": "in"
+ },
+ "avessì": {
+  "n": 12,
+  "errori": 12,
+  "gold": "avessi"
+ },
+ "uonuni": {
+  "n": 8,
+  "errori": 8,
+  "gold": "uomini"
+ },
+ "sìa": {
+  "n": 117,
+  "errori": 117,
+  "gold": "sia"
+ },
+ "1l": {
+  "n": 22,
+  "errori": 22,
+  "gold": "il"
+ },
+ "sìcurezza": {
+  "n": 18,
+  "errori": 18,
+  "gold": "sicurezza"
+ },
+ "cli": {
+  "n": 5,
+  "errori": 5,
+  "gold": "chi"
+ },
+ "sensìbili": {
+  "n": 5,
+  "errori": 5,
+  "gold": "sensibili"
+ },
+ "sensì": {
+  "n": 8,
+  "errori": 8,
+  "gold": "sensi"
+ },
+ "passìoni": {
+  "n": 21,
+  "errori": 21,
+  "gold": "passioni"
+ },
+ "lì": {
+  "n": 26,
+  "errori": 21,
+  "gold": "li"
+ },
+ "cssere": {
+  "n": 7,
+  "errori": 7,
+  "gold": "essere"
+ },
+ "ia": {
+  "n": 86,
+  "errori": 86,
+  "gold": "la"
+ },
+ "cd": {
+  "n": 5,
+  "errori": 5,
+  "gold": "ed"
+ },
+ "pon": {
+  "n": 14,
+  "errori": 14,
+  "gold": "non"
+ },
+ "uon": {
+  "n": 5,
+  "errori": 5,
+  "gold": "non"
+ },
+ "medesìmo": {
+  "n": 6,
+  "errori": 6,
+  "gold": "medesimo"
+ },
+ "clu": {
+  "n": 15,
+  "errori": 15,
+  "gold": "chi"
+ },
+ "ogm": {
+  "n": 10,
+  "errori": 10,
+  "gold": "ogni"
+ },
+ "diversì": {
+  "n": 13,
+  "errori": 13,
+  "gold": "diversi"
+ },
+ "stessì": {
+  "n": 30,
+  "errori": 30,
+  "gold": "stessi"
+ },
+ "stess0": {
+  "n": 22,
+  "errori": 22,
+  "gold": "stesso"
+ },
+ "mm": {
+  "n": 7,
+  "errori": 7,
+  "gold": "in"
+ },
+ "esìto": {
+  "n": 6,
+  "errori": 6,
+  "gold": "esito"
+ },
+ "î’": {
+  "n": 19,
+  "errori": 19,
+  "gold": "l"
+ },
+ "casì": {
+  "n": 10,
+  "errori": 10,
+  "gold": "casi"
+ },
+ "confessìone": {
+  "n": 6,
+  "errori": 6,
+  "gold": "confessione"
+ },
+ "siìmili": {
+  "n": 5,
+  "errori": 5,
+  "gold": "simili"
+ },
+ "compassìone": {
+  "n": 8,
+  "errori": 8,
+  "gold": "compassione"
+ },
+ "sìstema": {
+  "n": 8,
+  "errori": 8,
+  "gold": "sistema"
+ },
+ "îa": {
+  "n": 5,
+  "errori": 5,
+  "gold": "la"
+ },
+ "nou": {
+  "n": 15,
+  "errori": 15,
+  "gold": "non"
+ },
+ "delitù": {
+  "n": 8,
+  "errori": 8,
+  "gold": "delitti"
+ },
+ "possìbile": {
+  "n": 9,
+  "errori": 9,
+  "gold": "possibile"
+ },
+ "consìste": {
+  "n": 5,
+  "errori": 5,
+  "gold": "consiste"
+ },
+ "sìamo": {
+  "n": 12,
+  "errori": 12,
+  "gold": "siamo"
+ },
+ "sù": {
+  "n": 25,
+  "errori": 25,
+  "gold": "su"
+ },
+ "ce": {
+  "n": 22,
+  "errori": 19,
+  "gold": "e"
+ },
+ "medesìmi": {
+  "n": 6,
+  "errori": 6,
+  "gold": "medesimi"
+ },
+ "sparsì": {
+  "n": 5,
+  "errori": 5,
+  "gold": "sparsi"
+ },
+ "h": {
+  "n": 5,
+  "errori": 5,
+  "gold": "li"
+ },
+ "medesiìmo": {
+  "n": 6,
+  "errori": 6,
+  "gold": "medesimo"
+ },
+ "siìstema": {
+  "n": 6,
+  "errori": 6,
+  "gold": "sistema"
+ },
+ "passìone": {
+  "n": 5,
+  "errori": 5,
+  "gold": "passione"
+ },
+ "medesìma": {
+  "n": 6,
+  "errori": 6,
+  "gold": "medesima"
+ },
+ "sìano": {
+  "n": 7,
+  "errori": 7,
+  "gold": "siano"
+ },
+ "delia": {
+  "n": 5,
+  "errori": 5,
+  "gold": "della"
+ },
+ "cuì": {
+  "n": 9,
+  "errori": 9,
+  "gold": "cui"
+ },
+ "pl’": {
+  "n": 10,
+  "errori": 10,
+  "gold": "l"
+ },
+ "sensìbile": {
+  "n": 6,
+  "errori": 6,
+  "gold": "sensibile"
+ },
+ "sìcuro": {
+  "n": 5,
+  "errori": 5,
+  "gold": "sicuro"
+ },
+ "debol": {
+  "n": 5,
+  "errori": 5,
+  "gold": "deboli"
+ },
+ "sensìbilità": {
+  "n": 6,
+  "errori": 6,
+  "gold": "sensibilità"
+ },
+ "hi": {
+  "n": 5,
+  "errori": 5,
+  "gold": "41"
+ },
+ "je": {
+  "n": 12,
+  "errori": 12,
+  "gold": "le"
+ },
+ "esìlio": {
+  "n": 8,
+  "errori": 8,
+  "gold": "esilio"
+ },
+ "banno": {
+  "n": 5,
+  "errori": 5,
+  "gold": "hanno"
+ },
+ "sìccome": {
+  "n": 8,
+  "errori": 8,
+  "gold": "siccome"
+ },
+ "ogui": {
+  "n": 11,
+  "errori": 11,
+  "gold": "ogni"
+ },
+ "debtti": {
+  "n": 5,
+  "errori": 5,
+  "gold": "delitti"
+ },
+ "dissì": {
+  "n": 12,
+  "errori": 12,
+  "gold": "dissi"
+ },
+ "alcum": {
+  "n": 7,
+  "errori": 7,
+  "gold": "alcuni"
+ },
+ "i’": {
+  "n": 23,
+  "errori": 19,
+  "gold": "l"
+ },
+ "ì": {
+  "n": 15,
+  "errori": 15,
+  "gold": "i"
+ },
+ "uè": {
+  "n": 5,
+  "errori": 5,
+  "gold": "nè"
+ },
+ "impressìone": {
+  "n": 6,
+  "errori": 6,
+  "gold": "impressione"
+ },
+ "uomi": {
+  "n": 9,
+  "errori": 9,
+  "gold": "uomini"
+ },
+ "sìno": {
+  "n": 7,
+  "errori": 7,
+  "gold": "sino"
+ },
+ "paesì": {
+  "n": 6,
+  "errori": 6,
+  "gold": "paesi"
+ },
+ "esìstenza": {
+  "n": 17,
+  "errori": 17,
+  "gold": "esistenza"
+ },
+ "ll": {
+  "n": 7,
+  "errori": 7,
+  "gold": "il"
+ },
+ "uommi": {
+  "n": 5,
+  "errori": 5,
+  "gold": "uomini"
+ },
+ "vità": {
+  "n": 5,
+  "errori": 5,
+  "gold": "vita"
+ },
+ "benefici": {
+  "n": 5,
+  "errori": 3,
+  "gold": "beneficj"
+ },
+ "ba": {
+  "n": 7,
+  "errori": 7,
+  "gold": "ha"
+ },
+ "asìlo": {
+  "n": 5,
+  "errori": 5,
+  "gold": "asilo"
+ },
+ "ess0": {
+  "n": 8,
+  "errori": 8,
+  "gold": "esso"
+ },
+ "é": {
+  "n": 11,
+  "errori": 11,
+  "gold": "e"
+ },
+ "lutti": {
+  "n": 11,
+  "errori": 11,
+  "gold": "tutti"
+ },
+ "ass0ciazione": {
+  "n": 8,
+  "errori": 8,
+  "gold": "associazione"
+ },
+ "lutto": {
+  "n": 7,
+  "errori": 4,
+  "gold": "tutto"
+ },
+ "lu": {
+  "n": 8,
+  "errori": 8,
+  "gold": "tu"
+ },
+ "jo": {
+  "n": 21,
+  "errori": 21,
+  "gold": "io"
+ },
+ "solto": {
+  "n": 7,
+  "errori": 7,
+  "gold": "sotto"
+ },
+ "sìlenzio": {
+  "n": 9,
+  "errori": 9,
+  "gold": "silenzio"
+ },
+ "francesì": {
+  "n": 5,
+  "errori": 5,
+  "gold": "francesi"
+ },
+ "ila": {
+  "n": 16,
+  "errori": 16,
+  "gold": "la"
+ },
+ "el": {
+  "n": 5,
+  "errori": 5,
+  "gold": "ei"
+ },
+ "joro": {
+  "n": 5,
+  "errori": 5,
+  "gold": "loro"
+ },
+ "fe": {
+  "n": 6,
+  "errori": 3,
+  "gold": "118"
+ },
+ "îl": {
+  "n": 8,
+  "errori": 8,
+  "gold": "il"
+ },
+ "molli": {
+  "n": 5,
+  "errori": 3,
+  "gold": "molti"
+ },
+ "sepolero": {
+  "n": 6,
+  "errori": 6,
+  "gold": "sepolcro"
+ },
+ "sìgnore": {
+  "n": 12,
+  "errori": 12,
+  "gold": "signore"
+ },
+ "fossì": {
+  "n": 10,
+  "errori": 10,
+  "gold": "fossi"
+ },
+ "potessì": {
+  "n": 12,
+  "errori": 12,
+  "gold": "potessi"
+ },
+ "gua": {
+  "n": 7,
+  "errori": 7,
+  "gold": "sua"
+ },
+ "vedessì": {
+  "n": 7,
+  "errori": 7,
+  "gold": "vedessi"
+ },
+ "ta": {
+  "n": 5,
+  "errori": 5,
+  "gold": "la"
+ },
+ "cl’": {
+  "n": 10,
+  "errori": 10,
+  "gold": "ch"
+ },
+ "versì": {
+  "n": 7,
+  "errori": 7,
+  "gold": "versi"
+ },
+ "s0": {
+  "n": 14,
+  "errori": 14,
+  "gold": "so"
+ },
+ "passiìoni": {
+  "n": 6,
+  "errori": 6,
+  "gold": "passioni"
+ },
+ "dovessì": {
+  "n": 5,
+  "errori": 5,
+  "gold": "dovessi"
+ },
+ "mesì": {
+  "n": 10,
+  "errori": 10,
+  "gold": "mesi"
+ },
+ "né": {
+  "n": 14,
+  "errori": 11,
+  "gold": "nè"
+ },
+ "intesì": {
+  "n": 6,
+  "errori": 6,
+  "gold": "intesi"
+ },
+ "esiìstenza": {
+  "n": 6,
+  "errori": 6,
+  "gold": "esistenza"
+ },
+ "mici": {
+  "n": 5,
+  "errori": 5,
+  "gold": "miei"
+ },
+ "assìse": {
+  "n": 6,
+  "errori": 6,
+  "gold": "assise"
+ },
+ "voslra": {
+  "n": 5,
+  "errori": 5,
+  "gold": "vostra"
+ },
+ "perché": {
+  "n": 14,
+  "errori": 12,
+  "gold": "perchè"
+ },
+ "farsì": {
+  "n": 5,
+  "errori": 5,
+  "gold": "farsi"
+ },
+ "don": {
+  "n": 5,
+  "errori": 5,
+  "gold": "non"
+ },
+ "trovarsì": {
+  "n": 7,
+  "errori": 7,
+  "gold": "trovarsi"
+ },
+ "sìete": {
+  "n": 12,
+  "errori": 12,
+  "gold": "siete"
+ },
+ "s0no": {
+  "n": 6,
+  "errori": 6,
+  "gold": "sono"
+ },
+ "crisì": {
+  "n": 6,
+  "errori": 6,
+  "gold": "crisi"
+ },
+ "voslri": {
+  "n": 5,
+  "errori": 5,
+  "gold": "vostri"
+ },
+ "basì": {
+  "n": 5,
+  "errori": 5,
+  "gold": "basi"
+ },
+ "compirsì": {
+  "n": 5,
+  "errori": 5,
+  "gold": "compirsi"
+ },
+ "progress0": {
+  "n": 8,
+  "errori": 8,
+  "gold": "progresso"
+ },
+ "esìste": {
+  "n": 5,
+  "errori": 5,
+  "gold": "esiste"
+ },
+ "samiglia": {
+  "n": 6,
+  "errori": 6,
+  "gold": "famiglia"
+ },
+ "vila": {
+  "n": 5,
+  "errori": 5,
+  "gold": "vita"
+ },
+ "liberià": {
+  "n": 7,
+  "errori": 7,
+  "gold": "libertà"
+ }
+}
